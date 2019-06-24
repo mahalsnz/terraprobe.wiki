@@ -68,29 +68,3 @@ _To github.com:mabbettbyron/soilmoisture.git_
 create pull request in your github. It will be mahalsnz master branch to your master branch for now. Assign to mahalsnz
 
 mahalsnz user will then merge pull request.
-
-Dev Build
-
-Pre-req
-Pip installed for python
-Ansible installed with boto3
-
-1. Login to malah AWS accout as the username given to you
-1. Create a key pair using AWS your own that you have already generated.
-1. Set it up properly with right permissions
-
-Clone project from github
-
-1. mkdir dev, cd dev
-1. git clone https://github.com/mahalsnz/soilmoisture
-1. cd ansible
-1. Edit provisioning script and change the keypair variable to your keypairs name
-vars
-    instance_type: t2.micro
-    security_group: launch-wizard-1
-    image: ami-0fb7513bcdc525c3b
-    _keypair: fruition_
-    region: ap-southeast-2
-    count: 1
-1. ansible-playbook -i hosts -vv aws_provisioning.yml --ask-vault-pass aws_keys.yml
-1. Enter password
