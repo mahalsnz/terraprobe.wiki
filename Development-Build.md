@@ -1,8 +1,29 @@
 ## Local build
 
-See Software and Versions for software to install locally.
+See Software and Versions for software to install locally. Only have an Ansible AWS build script so far for AWS Linux 2 so you can create one for your local machine whatever it is if you want using that script as a guide.
 
-Clone soilmoisture project from github
+### Software to Install
+
+* python3
+* git
+* postgres10
+* python-psycopg2
+* pip
+
+### Python Packages to install
+
+* Django
+* django-address
+
+### Database
+
+Create soil database in postgres
+Create soiladmin user in postgres and give it ALL privileges including CREATEDB
+
+Edit /var/lib/pgsql/data/pg_hba.conf file 
+Make sure authentication method is set to 'md5'
+
+### Clone soilmoisture project from github
 
 1. mkdir dev
 1. cd dev
