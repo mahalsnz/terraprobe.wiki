@@ -4,16 +4,20 @@ Once we get a good test suite of data to use (90%) we can dump it out in .json f
 
 ### Dumping data
 
-python manage.py dumpdata --exclude auth.permission --exclude contenttypes --indent 2 > mock.json
+`python manage.py dumpdata --exclude auth.permission --exclude contenttypes --indent 2 > mock.json`
 
 ### Importing data
 
 Recreate database (Drop, create)
-postgres=# drop database soil;
-postgres=# create database soil;
+
+`postgres=# drop database soil;`
+
+`postgres=# create database soil;`
 
 Migrate database
-python manage.py migrate
+
+`python manage.py migrate`
 
 Import data
-python manage.py loaddata mock.json
+
+`python manage.py loaddata mock.json`
