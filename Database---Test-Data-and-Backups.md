@@ -20,4 +20,4 @@ Migrate database
 
 Import data
 
-`python manage.py loaddata mock.json`
+`python manage.py loaddata skeleton/dumps/1reading.json`
