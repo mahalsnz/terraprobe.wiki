@@ -13,12 +13,19 @@ See Software and Versions for software to install locally. Only have an Ansible 
 ### Python Packages to install
 
 * Django
+* psycopg2
 * django-address
+* djangorestframework
+* rest-pandas
 
 ### Database
 
 Create soil database in postgres
+`create database soil;`
 Create soiladmin user in postgres and give it ALL privileges including CREATEDB
+`create user soiladmin with password 'soiladmin';`
+`grant all privileges on database soil to soiladmin;`
+`alter user soiladmin createdb;`
 
 Edit /var/lib/pgsql/data/pg_hba.conf file 
 Make sure authentication method is set to 'md5'
