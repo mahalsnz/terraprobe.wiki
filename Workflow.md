@@ -4,24 +4,33 @@
 
 Keep simple for now. Just work on master branch.
 
-`cd dev`
+```bash
+cd dev
 
-`ls -la`
-_ansible_
-_.git_
-_README.md_
-_soil_
+ls -la
+ansible
+.git
+README.md
+soil
+```
+
 git status
 On branch master
 Your branch is up to date with 'origin/master'.nothing to commit, working tree clean
 
 `git remote set-url origin git@github.com:mabbettbyron/soilmoisture.git` (after ssh setup)
 
+```
 git remote -v
 origin	git@github.com:mabbettbyron/soilmoisture.git (fetch)
 origin	git@github.com:mabbettbyron/soilmoisture.git (push)
 upstream	https://github.com/mahalsnz/soilmoisture.git (fetch)
 upstream	https://github.com/mahalsnz/soilmoisture.git (push)
+```
+
+You may have to merge your local with the upstream master branch
+
+`git merge upstream/master`
 
 Add and update files for local staging
 
