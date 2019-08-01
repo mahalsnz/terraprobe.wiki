@@ -21,10 +21,15 @@ See Software and Versions for software to install locally. Only have an Ansible 
 ### Database
 
 Create soil database in postgres
+
 `create database soil;`
+
 Create soiladmin user in postgres and give it ALL privileges including CREATEDB
+
 `create user soiladmin with password 'soiladmin';`
+
 `grant all privileges on database soil to soiladmin;`
+
 `alter user soiladmin createdb;`
 
 Edit /var/lib/pgsql/data/pg_hba.conf file 
