@@ -4,7 +4,7 @@ Once we get a good test suite of data to use (90%) we can dump it out in .json f
 
 ### Dumping data
 
-`python manage.py dumpdata --exclude auth.permission --exclude contenttypes --indent 2 > mock.json`
+`python manage.py dumpdata --exclude auth.permission --exclude graphs --exclude contenttypes --indent 2 > mock.json`
 
 ### Importing data
 
@@ -20,4 +20,4 @@ Migrate database
 
 Import data
 
-`python manage.py loaddata skeleton/dumps/IncludesPartialKCET.json`
+`python manage.py loaddata skeleton/dumps/latest.json`
