@@ -4,6 +4,8 @@
 
 Keep simple for now. Just work on master branch.
 
+(If you need to clone from github)
+
 ```bash
 cd dev
 
