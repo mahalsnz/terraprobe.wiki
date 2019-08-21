@@ -66,8 +66,9 @@ _Your branch is ahead of 'origin/master' by 1 commit._
 
 _nothing to commit, working tree clean_
 
-`git push` (will be asked for password of ssh key until its added)
+`git push`
 
+```
 _Counting objects: 23, done._
 _Delta compression using up to 4 threads._
 _Compressing objects: 100% (19/19), done._
@@ -75,7 +76,14 @@ _Writing objects: 100% (23/23), 9.92 KiB | 1.42 MiB/s, done._
 _Total 23 (delta 0), reused 0 (delta 0)_
 _To github.com:mabbettbyron/soilmoisture.git_
    _027ac1a..0605e44  master -> master
+```
 
-create pull request in your github. It will be mahalsnz master branch to your master branch for now. Assign to mahalsnz
+## Pull Request
+
+Create a pull request in your github in your repository.
+
+It will compare mahalsnz master branch to your master branch.
+
+Make a comment and assign pull request to mahalsnz.
 
 mahalsnz user will then merge pull request.
