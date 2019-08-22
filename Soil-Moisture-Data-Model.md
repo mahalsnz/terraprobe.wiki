@@ -1,0 +1,1 @@
+https://github.com/mahalsnz/soilmoisture/blob/master/soil/Soil%20Data%20Model.jpg
