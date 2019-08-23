@@ -17,6 +17,7 @@ See Software and Versions for software to install locally. Only have an Ansible 
 * django-address
 * djangorestframework
 * rest-pandas
+* requests
 
 ### Database
 
