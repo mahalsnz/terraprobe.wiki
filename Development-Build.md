@@ -43,7 +43,7 @@ Make sure authentication method is set to 'md5'
 1. git clone https://github.com/mahalsnz/soilmoisture/soil
 1. cd soilmoisture/soil
 1. python manage.py migrate
-1. python manage.py createsuperuser
+1. Either (for clean db) python manage.py createsuperuser or python manage.py loaddata skeleton/dumps/latest.json (for canned test data)
 1. python manage.py runserver
 
 ## Building in AWS
