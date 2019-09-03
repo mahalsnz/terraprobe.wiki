@@ -47,9 +47,13 @@ Commit stage files
 
 `git commit -m "#6 - Initial Django setup to display Fruition logo."`
 
-Fetch upstream to make sure your origin is the same
+Pull the master branch from your origin (your github account) to make sure changes you have made locally are up to date with what's at github. 
 
-`git fetch upstream`
+`git pull origin master`
+
+Make sure you merge now and again with the upstream master where others have had work merged into.
+
+`git merge upstream/master`
 
 _remote: Enumerating objects: 1, done._
 _remote: Counting objects: 100% (1/1), done._
