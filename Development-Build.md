@@ -19,6 +19,7 @@ See Software and Versions for software to install locally. Only have an Ansible 
 * rest-pandas
 * requests
 * django-crispy-forms
+* django-extensions
 
 ### Database
 
