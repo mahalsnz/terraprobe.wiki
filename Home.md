@@ -3,7 +3,7 @@ Welcome to the soilmoisture wiki!
 ## User Documentation and Help
 
 * [Adding A Technician](https://github.com/mahalsnz/soilmoisture/wiki/Adding-a-Technician)
-* [Adding A Farm](asdf)
+* [Adding A Farm](https://github.com/mahalsnz/soilmoisture/wiki/Adding-New-Farms)
 * [Adding A Site](asdf)
 
 ## Developer Documentation and Help
