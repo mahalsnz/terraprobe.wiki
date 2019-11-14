@@ -1,7 +1,16 @@
 Welcome to the soilmoisture wiki!
 
-Home page is going to be mostly for release info and major changes alerts.
+## User Documentation and Help
 
-Documentation and Help are on other pages.
+* [Adding A Technician](https://github.com/mahalsnz/soilmoisture/wiki/Adding-a-Technician)
+* [Adding A Farm](asdf)
+* [Adding A Site](asdf)
+
+## Developer Documentation and Help
+
+* [Software and Versions](https://github.com/mahalsnz/soilmoisture/wiki/Software-and-Versions)
+* [Development Build](https://github.com/mahalsnz/soilmoisture/wiki/Development-Build)
+* [Development Workflow](https://github.com/mahalsnz/soilmoisture/wiki/Development-Workflow)
+* [Database Test Data and Backups](https://github.com/mahalsnz/soilmoisture/wiki/Database---Test-Data-and-Backups)
 
 
