@@ -5,6 +5,7 @@ Welcome to the soilmoisture wiki!
 * [Adding A Technician](https://github.com/mahalsnz/soilmoisture/wiki/Adding-a-Technician)
 * [Adding A Farm](https://github.com/mahalsnz/soilmoisture/wiki/Adding-New-Farms)
 * [Adding A Site](https://github.com/mahalsnz/soilmoisture/wiki/Adding-a-New-Site)
+* [Uploading Nuetron, Diviner and PRWin readings files](https://github.com/mahalsnz/soilmoisture/wiki/Adding-a-New-Site)
 
 ## Developer Documentation and Help
 
