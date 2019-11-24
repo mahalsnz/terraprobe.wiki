@@ -9,6 +9,7 @@ Once we get a good test suite of data to use (90%) we can dump it out in .json f
 ### Importing data
 
 Recreate database (Drop, create)
+
 `sudo -su postgres`
 
 `psql`
