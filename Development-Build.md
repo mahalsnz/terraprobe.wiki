@@ -42,7 +42,7 @@ Make sure authentication method is set to 'md5'
 
 1. mkdir dev
 1. cd dev
-1. git clone https://github.com/mahalsnz/soilmoisture/soil
+1. git clone https://github.com/mahalsnz/soilmoisture.git
 1. cd soilmoisture/soil
 1. python manage.py migrate
 1. Either (for clean db) python manage.py createsuperuser or python manage.py loaddata skeleton/dumps/latest.json (for canned test data)
