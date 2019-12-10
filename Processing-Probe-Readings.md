@@ -7,7 +7,9 @@ During the Process Root Zones the reading fields;
 * RZ2
 * RZ3
 are derived for all reading types (probe, full point and refill).
+
 The sites Root Zones are used to specify which of the readings counts depths should be summed for each root zone.
-See [Formula Worksheet Root Zone](https://docs.google.com/spreadsheets/d/1tz9kwkICMXdLSLKCksOVytjTV0hg3SUFZ7Ng4uPwVWA/edit#gid=281777433)for example
+
+See [Formula Worksheet Root Zone](https://docs.google.com/spreadsheets/d/1tz9kwkICMXdLSLKCksOVytjTV0hg3SUFZ7Ng4uPwVWA/edit#gid=281777433) for example
 
 ## Meter
