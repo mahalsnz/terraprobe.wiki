@@ -1,16 +1,24 @@
 Welcome to the soilmoisture wiki!
 
-# User Documentation and Help
+## User Documentation and Help
+
+### Users
 
 * [Adding a new user (Technician)](https://github.com/mahalsnz/soilmoisture/wiki/Adding-a-new-user-(Technician))
 * [Changing user permissions](https://github.com/mahalsnz/soilmoisture/wiki/Changing-user-permissions)
+
+### Addresses, Farms & Sites
+
 * [Adding A Farm](https://github.com/mahalsnz/soilmoisture/wiki/Adding-New-Farms)
 * [Adding A Site](https://github.com/mahalsnz/soilmoisture/wiki/Adding-a-New-Site)
+
+### Readings
+
 * [Uploading Nuetron, Diviner and PRWin readings files](https://github.com/mahalsnz/soilmoisture/wiki/Uploading-Neutron,-Diviner-and-PRWin-readings-files)
 * [Adding a New Probe](https://github.com/mahalsnz/soilmoisture/wiki/Adding-a-New-Probe)
 * [Processing Probe Readings](https://github.com/mahalsnz/soilmoisture/wiki/Processing-Probe-Readings)
 
-# Developer Documentation and Help
+## Developer Documentation and Help
 
 * [Software and Versions](https://github.com/mahalsnz/soilmoisture/wiki/Software-and-Versions)
 * [Development Build](https://github.com/mahalsnz/soilmoisture/wiki/Development-Build)
