@@ -9,6 +9,7 @@ Welcome to the soilmoisture wiki!
 
 ### Addresses, Farms & Sites
 
+* [Adding an address](https://github.com/mahalsnz/soilmoisture/wiki/Adding-an-address)
 * [Adding A Farm](https://github.com/mahalsnz/soilmoisture/wiki/Adding-New-Farms)
 * [Adding A Site](https://github.com/mahalsnz/soilmoisture/wiki/Adding-a-New-Site)
 
