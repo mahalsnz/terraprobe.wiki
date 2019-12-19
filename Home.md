@@ -3,6 +3,7 @@ Welcome to the soilmoisture wiki!
 # User Documentation and Help
 
 * [Adding a new user (Technician)](https://github.com/mahalsnz/soilmoisture/wiki/Adding-a-new-user-(Technician))
+* [Changing user permissions](https://github.com/mahalsnz/soilmoisture/wiki/Changing-user-permissions)
 * [Adding A Farm](https://github.com/mahalsnz/soilmoisture/wiki/Adding-New-Farms)
 * [Adding A Site](https://github.com/mahalsnz/soilmoisture/wiki/Adding-a-New-Site)
 * [Uploading Nuetron, Diviner and PRWin readings files](https://github.com/mahalsnz/soilmoisture/wiki/Uploading-Neutron,-Diviner-and-PRWin-readings-files)
