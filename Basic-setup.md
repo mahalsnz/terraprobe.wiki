@@ -19,10 +19,11 @@ This describes from a blank database what is required to get up and running. Thi
 
 ### Add Technicians
 
+[Add Technician](https://github.com/mahalsnz/soilmoisture/wiki/Adding-a-new-user-(Technician))
 
-## Add Sites
+### Add Sites
 
-
+[Add Site](https://github.com/mahalsnz/soilmoisture/wiki/Adding-a-New-Site)
 
 ### Season Start and End dates
 
