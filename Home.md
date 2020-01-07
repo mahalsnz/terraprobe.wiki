@@ -11,10 +11,11 @@ Welcome to the soilmoisture wiki!
 * [Adding a new user (Technician)](https://github.com/mahalsnz/soilmoisture/wiki/Adding-a-new-user-(Technician))
 * [Changing user permissions](https://github.com/mahalsnz/soilmoisture/wiki/Changing-user-permissions)
 
-### Addresses, Farms & Sites
+### Addresses, Farms, Crops & Sites
 
 * [Adding an address](https://github.com/mahalsnz/soilmoisture/wiki/Adding-an-address)
 * [Adding A Farm](https://github.com/mahalsnz/soilmoisture/wiki/Adding-New-Farms)
+* [Adding A Crop](https://github.com/mahalsnz/soilmoisture/wiki/Adding-a-New-Crop)
 * [Adding A Site](https://github.com/mahalsnz/soilmoisture/wiki/Adding-a-New-Site)
 
 ### Readings
