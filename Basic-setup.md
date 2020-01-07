@@ -32,7 +32,7 @@ This describes from a blank database what is required to get up and running. Thi
 1. Navigate to Admin Site from Home Page
 1. Under SKELETON cick Add Season
 1. Enter Season Name. This will be the a year in the format YYYY. If the season spans multiple years, choose the the latest year of the two.
-1. Set the Currewnt flag to on.
+1. Set the Current Flag to yes.
 
 1. Open the Season Wizard from the main menue
 
