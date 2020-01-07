@@ -9,7 +9,22 @@ This describes from a blank database what is required to get up and running. Thi
 * Refill
 * Full Point
 
+### Add Farms
+
+[Add Farm](https://github.com/mahalsnz/soilmoisture/wiki/Adding-New-Farms)
+
+### Add Crops
+
+[Add Crop](https://github.com/mahalsnz/soilmoisture/wiki/Adding-a-New-Crop)
+
+### Add Technicians
+
+
+## Add Sites
+
+
+
 ### Season Start and End dates
 
-1. 
+1. Open the Season Wizard from the main menue
 
