@@ -2,6 +2,10 @@ Welcome to the soilmoisture wiki!
 
 ## User Documentation and Help
 
+### Set Up
+
+* [Basic Setup](https://github.com/mahalsnz/soilmoisture/wiki/Basic-setup)
+
 ### Users
 
 * [Adding a new user (Technician)](https://github.com/mahalsnz/soilmoisture/wiki/Adding-a-new-user-(Technician))
