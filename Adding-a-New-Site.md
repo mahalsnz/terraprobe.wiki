@@ -11,7 +11,8 @@ Make sure the Farm that the Site is part of has already been added.
 
 However you are not going to get the results you want without filling in most of the other fields.
 
+**Note:**
 Each Site has to have the below to function properly in a season
 
-1. A Season start and end
+1. A Season Start date and Season End date
 2. A Full Point and Refill reading type within that season
