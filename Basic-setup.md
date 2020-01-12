@@ -25,7 +25,7 @@ This describes from a blank database what is required to get up and running. Thi
 
 [Add Site](https://github.com/mahalsnz/soilmoisture/wiki/Adding-a-New-Site)
 
-### Season Start and End dates
+### Setting up Seasons for your Sites, Crops and Regions
 
 #### Add Season
 
@@ -34,5 +34,15 @@ This describes from a blank database what is required to get up and running. Thi
 1. Enter Season Name. This will be the a year in the format YYYY. If the season spans multiple years, choose the the latest year of the two.
 1. Set the Current Flag to yes.
 
-1. Open the Season Wizard from the main menue
+#### Add Season Start and End dates
+
+1. Open the Season Wizard from the main menu
+1. Select the Crop, region and Season you want to add season start and end dates for sites that match your selection.
+1. Pick a Season Start date and Season End date. Click Save and a Season Start date and Season End date will be individually saved for each site for that Season.
+
+**Note:** This means if a Site in a particular region and crop type has differnet season start and end dates, you will need to manually change each site individually.
+
+**Note:** If a Site already has a season start and end date for that Season, a warning will be given and nothing will be done.
+
+
 
