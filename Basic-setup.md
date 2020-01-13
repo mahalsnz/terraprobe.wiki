@@ -27,7 +27,7 @@ This describes from a blank database what is required to get up and running. Thi
 
 ### Setting up Seasons for your Sites, Crops and Regions
 
-#### Add Season
+#### Add Seasons
 
 1. Navigate to Admin Site from Home Page
 1. Under SKELETON cick Add Season
@@ -43,6 +43,10 @@ This describes from a blank database what is required to get up and running. Thi
 **Note:** This means if a Site in a particular region and crop type has differnet season start and end dates, you will need to manually change each site individually.
 
 **Note:** If a Site already has a season start and end date for that Season, a warning will be given and nothing will be done.
+
+### Add Probes
+
+[Add Neutron Probe](https://github.com/mahalsnz/soilmoisture/wiki/Adding-a-New-Nuetron-Probe)
 
 
 
