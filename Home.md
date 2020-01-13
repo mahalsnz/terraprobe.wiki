@@ -21,7 +21,7 @@ Welcome to the soilmoisture wiki!
 ### Readings
 
 * [Uploading Nuetron, Diviner and PRWin readings files](https://github.com/mahalsnz/soilmoisture/wiki/Uploading-Neutron,-Diviner-and-PRWin-readings-files)
-* [Adding a New Probe](https://github.com/mahalsnz/soilmoisture/wiki/Adding-a-New-Probe)
+* [Adding a New Neutron Probe](https://github.com/mahalsnz/soilmoisture/wiki/Adding-a-New-Neutron-Probe)
 * [Processing Probe Readings](https://github.com/mahalsnz/soilmoisture/wiki/Processing-Probe-Readings)
 
 ## Developer Documentation and Help
