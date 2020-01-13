@@ -47,6 +47,9 @@ This describes from a blank database what is required to get up and running. Thi
 ### Add Probes
 
 [Add Neutron Probe](https://github.com/mahalsnz/soilmoisture/wiki/Adding-a-New-Nuetron-Probe)
+[Add Diviner Probe](https://github.com/mahalsnz/soilmoisture/wiki/Adding-a-New-Diviner-Probe)
 
+### Adding Readings
+[Upload Reading Files](https://github.com/mahalsnz/soilmoisture/wiki/Uploading-Neutron%2C-Diviner-and-PRWin-readings-files)
 
 
