@@ -25,8 +25,8 @@ In django view code something like this generates both data.messages and data.su
 https://stackoverflow.com/questions/13256817/django-how-to-show-messages-under-ajax-function
 
 
-`
-def load_report_reading_types(request):
+
+`def load_report_reading_types(request):
     data = {}
     success = {}
     try:
@@ -52,13 +52,11 @@ def load_report_reading_types(request):
         })
     data['success'] = success
     data['messages'] = django_messages
-    return JsonResponse(data)
-`
+    return JsonResponse(data)`
 
 Example that uses data.messages to update the messages displayed in web page
 
-`
-function updateMessages(messages){
+`function updateMessages(messages){
     $("#div_messages").empty();
     $.each(messages, function (i, m) {
                     $("#div_messages").append("<div class='alert " + m.extra_tags + " alert-dismissible' role='alert'>" +
@@ -67,5 +65,4 @@ function updateMessages(messages){
                     "</button>" +
                     m.message + "</div>");
     });
-}
-`
+}`
