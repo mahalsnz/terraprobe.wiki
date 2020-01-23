@@ -6,8 +6,8 @@ However, it is best to load only the data needed to update page and have javascr
 
 As an example of just using jquery ajax call.
 
-`
-function loadReport(url, type) {
+
+`function loadReport(url, type) {
         $.ajax({
             url: url,
             data: {type: type},
@@ -18,8 +18,8 @@ function loadReport(url, type) {
                 displayReport(data.success, type)
             }
         });
-    }
-`
+    }`
+
 In django view code something like this generates both data.messages and data.success. This means returning a JSON response with both messages for django's messaging system as well as the data to uses.
 
 https://stackoverflow.com/questions/13256817/django-how-to-show-messages-under-ajax-function
