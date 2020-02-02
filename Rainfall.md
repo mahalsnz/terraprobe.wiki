@@ -16,5 +16,23 @@ A Site has a new soil reading added on 2019-10-04. This Site's Farm has the Weat
 * a **startdate** of 2019-09-26 _2019-09-25 plus 1_
 * a **period** of 8 days _(2019-10-04 - 2019-09-25) minus 1_
 
-This gives the request to metwatch of 
-https://hortplus.metwatch.nz/index.php?pageID=wxn_wget_post&serial=***&period=8&startdate=2019-9 26&format=csv&interval=D&stations=PKT&metvars=RN_T
+This gives the request to metwatch of:
+
+https://hortplus.metwatch.nz/index.php?pageID=wxn_wget_post&serial=***&period=8&startdate=2019-9-26&format=csv&interval=D&stations=PKT&metvars=RN_T
+
+The output from metwatch gives us:
+
+`
+"Station Id","Start Date","Stop Date","Rain Total"
+PKT,"2019-09-25 09:00:00","2019-09-26 09:00:00",0.0
+PKT,"2019-09-26 09:00:00","2019-09-27 09:00:00",0.0
+PKT,"2019-09-27 09:00:00","2019-09-28 09:00:00",0.0
+PKT,"2019-09-28 09:00:00","2019-09-29 09:00:00",0.0
+PKT,"2019-09-29 09:00:00","2019-09-30 09:00:00",0.0
+PKT,"2019-09-30 09:00:00","2019-10-01 09:00:00",7.3
+PKT,"2019-10-01 09:00:00","2019-10-02 09:00:00",18.3
+PKT,"2019-10-02 09:00:00","2019-10-03 09:00:00",2.4
+PKT,"2019-10-03 09:00:00","2019-10-04 09:00:00",0.0
+`
+
+
