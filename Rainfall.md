@@ -1,6 +1,6 @@
 ## Hortplus
 
-Rainfall for a Reading can be retrieved via Hortplus's metwatch.nz service. Fruition has an account with Hortplus that allows a serial key to be used to access many weatherstations horticultural data. (see attached Hortplus documentation) For Rainfall the process works as below.
+Rainfall for a Reading can be retrieved via Hortplus's metwatch.nz service. Fruition has an account with Hortplus that allows a serial key to be used to access many weatherstations horticultural data. (see attached Hortplus documentation). For Rainfall the process works as below.
 
 ### Weather Stations
 
@@ -8,13 +8,16 @@ Each Farm can have one Weather Station attached to it. A Weather Station has a n
 
 ### Getting Rainfall for a Period of Time
 
-Fruition takes soil readings for a particular date, and this date can be any number of days from the previous reading date. This means for any soil reading we need to calulcate the amount of days between that reading and the previous reading and total up the amount of rain for each day.
+Fruition takes soil readings for a particular date, and this date can be any number of days from the previous reading date. This means for any soil reading we need to calculate the amount of days between that reading and the previous reading and total up the amount of rain for each day.
 
 #### An example:
 
-A Site has a new soil reading added on 2019-10-04. This Site's Farm has the Weather Station Puketapu assigned. The Sites's previous soil reading was on 2019-09-25. This means we want to calculate the amount of rain from 2019-09-26 to 2019-10-04. This gives us:
+A Site has a new soil reading added on 2019-10-04. This Site's Farm has the Weather Station Puketapu assigned to it. The Sites's previous soil reading was on 2019-09-25. This means we want to calculate the amount of rain from 2019-09-26 to 2019-10-04. This gives us:
 * a **startdate** of 2019-09-26 _2019-09-25 plus 1_
 * a **period** of 8 days _(2019-10-04 - 2019-09-25) minus 1_
+* a **stations** of PKT
+* a **interval** of D
+* a **metvars** of RN_T
 
 This gives the request to metwatch of:
 
@@ -46,6 +49,6 @@ Adding up those days will give us a total of 28.0 mm's of rain. This is the rain
 
 ### How it works overall
 
-Rainfall data will need to be loaded for soil readings every day after the probe reading have been uploaded to the database and before the processes to generate all the derived data.
-A process to do this can be triggered through the website or run automatically at a certain time. The process will update all soil readings that have no value for rainfall.
-Rainfall for a particular soil reading can also be updated manually as well. However it is suggested that a value be deleted and the process run again to make sure we are always getting the data from hortplus.
+* Rainfall data will need to be loaded for soil readings every day after the probe reading have been uploaded to the database and before the processes to generate all the derived data.
+* A process to do this can be triggered through the website or run automatically at a certain time. The process will update all soil readings that have no value for rainfall.
+* Rainfall for a particular soil reading can also be updated manually as well. However it is suggested that a value be deleted and the process run again to make sure we are always getting the data from hortplus.
