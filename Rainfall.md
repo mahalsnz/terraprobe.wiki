@@ -1,6 +1,6 @@
 ### Hortplus
 
-Rainfall for a Reading can be retrieved via Hortplus's metwatch.nz service. Fruition has an account with Hortplus that allows a serial key to be used to access many weatherstations horticultural data. (see attached Hortplus documentation). For Rainfall the process works as below.
+Rainfall for a Reading can be retrieved via Hortplus's metwatch.nz service. Fruition has an account with Hortplus that allows a serial key to be used to access many weatherstations horticultural data. (see attached [Hortplus](https://drive.google.com/open?id=0B4JKH_NfNSKxMXVpd04zalV6QmlVWkpJZ2xRbXduRnNNUzY0) documentation). For Rainfall the process works as below.
 
 ### Weather Stations
 
