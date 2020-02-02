@@ -25,6 +25,11 @@ Welcome to the soilmoisture wiki!
 * [Adding a New Diviner Probe](https://github.com/mahalsnz/soilmoisture/wiki/Adding-a-New-Diviner-Probe)
 * [Processing Probe Readings](https://github.com/mahalsnz/soilmoisture/wiki/Processing-Probe-Readings)
 
+### Rainfall And Evapotranspiration (ET) data
+
+* [Adding Rainfall to Readings](https://github.com/mahalsnz/soilmoisture/wiki/Rainfall)
+* [Adding ET data](https://github.com/mahalsnz/soilmoisture/wiki/Et)
+
 ## Developer Documentation and Help
 
 * [Software and Versions](https://github.com/mahalsnz/soilmoisture/wiki/Software-and-Versions)
