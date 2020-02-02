@@ -22,15 +22,30 @@ https://hortplus.metwatch.nz/index.php?pageID=wxn_wget_post&serial=***&period=8&
 
 The output from metwatch gives us:
 
-"Station Id","Start Date","Stop Date","Rain Total"
-PKT,"2019-09-25 09:00:00","2019-09-26 09:00:00",0.0
-PKT,"2019-09-26 09:00:00","2019-09-27 09:00:00",0.0
-PKT,"2019-09-27 09:00:00","2019-09-28 09:00:00",0.0
-PKT,"2019-09-28 09:00:00","2019-09-29 09:00:00",0.0
-PKT,"2019-09-29 09:00:00","2019-09-30 09:00:00",0.0
-PKT,"2019-09-30 09:00:00","2019-10-01 09:00:00",7.3
-PKT,"2019-10-01 09:00:00","2019-10-02 09:00:00",18.3
-PKT,"2019-10-02 09:00:00","2019-10-03 09:00:00",2.4
-PKT,"2019-10-03 09:00:00","2019-10-04 09:00:00",0.0
+`"Station Id","Start Date","Stop Date","Rain Total"`
 
+`PKT,"2019-09-25 09:00:00","2019-09-26 09:00:00",0.0`
 
+`PKT,"2019-09-26 09:00:00","2019-09-27 09:00:00",0.0`
+
+`PKT,"2019-09-27 09:00:00","2019-09-28 09:00:00",0.0`
+
+`PKT,"2019-09-28 09:00:00","2019-09-29 09:00:00",0.0`
+
+`PKT,"2019-09-29 09:00:00","2019-09-30 09:00:00",0.0`
+
+`PKT,"2019-09-30 09:00:00","2019-10-01 09:00:00",7.3`
+
+`PKT,"2019-10-01 09:00:00","2019-10-02 09:00:00",18.3`
+
+`PKT,"2019-10-02 09:00:00","2019-10-03 09:00:00",2.4`
+
+`PKT,"2019-10-03 09:00:00","2019-10-04 09:00:00",0.0`
+
+Adding up those days will give us a total of 28.0 mm's of rain. This is the rainfall figure that will be saved to the soil reading for 2019-10-04.
+
+### How it works overall
+
+Rainfall data will need to be loaded for soil readings every day after the probe reading have been uploaded to the database and before the processes to generate all the derived data.
+A process to do this can be triggered through the website or run automatically at a certain time. The process will update all soil readings that have no value for rainfall.
+Rainfall for a particular soil reading can also be updated manually as well. However it is suggested that a value be deleted and the process run again to make sure we are always getting the data from hortplus.
