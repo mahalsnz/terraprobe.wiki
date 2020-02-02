@@ -12,9 +12,9 @@ Fruition takes soil readings for a particular date, and this date can be any num
 
 #### An example:
 
-A Site has a new soil reading added on 2019-10-04. This Site's Farm has the Weather Station Puketapu assigned to it. The Sites's previous soil reading was on 2019-09-25. This means we want to calculate the amount of rain from 2019-09-26 to 2019-10-04. This gives us:
-* a **startdate** of 2019-09-26 _2019-09-25 plus 1_
-* a **period** of 8 days _(2019-10-04 - 2019-09-25) minus 1_
+A Site has a new soil reading added on 2019-10-04. This Site's Farm has the Weather Station Puketapu assigned to it. The Site's previous soil reading was on 2019-09-25. This means we want to calculate the amount of rain from 2019-09-26 to 2019-10-04. This gives us:
+* a **startdate** of 2019-09-26 _(2019-09-25 plus 1)_
+* a **period** of 8 days _((2019-10-04 - 2019-09-25) minus 1)_
 * a **stations** of PKT
 * a **interval** of D
 * a **metvars** of RN_T
