@@ -34,6 +34,17 @@ This describes from a blank database what is required to get up and running. Thi
 1. Enter Season Name. This will be the a year in the format YYYY. If the season spans multiple years, choose the the latest year of the two.
 1. Set the Current Flag to yes.
 
+#### Add Season Start and Season End Critical Date types
+
+1. Navigate to Admin Site from Home Page
+1. Under SKELETON cick Add Critical date type
+1. Enter 'Start' for name.
+1. Check the Season flag.
+1. Click Save and Add Another
+1. Enter 'End' for name.
+1. Check the Season flag.
+1. Click Save
+
 #### Add Season Start and End dates
 
 1. Open the Season Wizard from the main menu
