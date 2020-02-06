@@ -6,8 +6,8 @@ However, it is best to load only the data needed to update page and have javascr
 
 As an example of just using jquery ajax call.
 
-
-`function loadReport(url, type) {
+```
+function loadReport(url, type) {
         $.ajax({
             url: url,
             data: {type: type},
@@ -18,15 +18,15 @@ As an example of just using jquery ajax call.
                 displayReport(data.success, type)
             }
         });
-    }`
+    }
+```
 
 In django view code something like this generates both data.messages and data.success. This means returning a JSON response with both messages for django's messaging system as well as the data to uses.
 
 https://stackoverflow.com/questions/13256817/django-how-to-show-messages-under-ajax-function
 
-
-
-`def load_report_reading_types(request):
+```
+def load_report_reading_types(request):
     data = {}
     success = {}
     try:
@@ -52,11 +52,13 @@ https://stackoverflow.com/questions/13256817/django-how-to-show-messages-under-a
         })
     data['success'] = success
     data['messages'] = django_messages
-    return JsonResponse(data)`
+    return JsonResponse(data)
+```
 
 Example that uses data.messages to update the messages displayed in web page
 
-`function updateMessages(messages){
+```
+function updateMessages(messages){
     $("#div_messages").empty();
     $.each(messages, function (i, m) {
                     $("#div_messages").append("<div class='alert " + m.extra_tags + " alert-dismissible' role='alert'>" +
@@ -65,4 +67,5 @@ Example that uses data.messages to update the messages displayed in web page
                     "</button>" +
                     m.message + "</div>");
     });
-}`
+}
+```
