@@ -37,5 +37,6 @@ Welcome to the soilmoisture wiki!
 * [Development Workflow](https://github.com/mahalsnz/soilmoisture/wiki/Development-Workflow)
 * [Database Test Data and Backups](https://github.com/mahalsnz/soilmoisture/wiki/Database---Test-Data-and-Backups)
 * [Helpful Hints](https://github.com/mahalsnz/soilmoisture/wiki/Helpfuk-Hints)
+* [Project Conventions](https://github.com/mahalsnz/soilmoisture/wiki/Project-Conventions)
 
 
