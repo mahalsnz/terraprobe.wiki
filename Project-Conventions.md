@@ -2,7 +2,9 @@
 
 Underscores between words
 
+```
 <div id="reading-list" data-readings-url="{% url 'ajax_load_site_readings' %}>
+```
 
 ### Web
 
@@ -14,9 +16,9 @@ Hyphons between words in code.
 
 eg:
 
+```
 <button type="button" id="show-graph">Graph</button>
-
-
+```
 
 ### Python
 
