@@ -9,5 +9,5 @@
 1. Click Save.
 
 Note:
-* A Crop does not have to have Variety. Mostly they will have.
-* The same variety can apply to multiple crops
+* A Crop does not have to have a Variety. Mostly they will have.
+* The same Variety can apply to multiple Crops
