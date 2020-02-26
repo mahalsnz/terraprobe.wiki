@@ -1,6 +1,6 @@
-**Crops **are the main product of a site. This would be Apple, Grape or Lettuce.
+**Crops** are the main product of a site. This would be Apple, Grape or Lettuce.
 
-**Varieties **are the granular type of that product. This would be Pacific Rose for Apple, Pinot Noir for Grape or Winter Trimph for Lettuce.
+**Varieties** are the granular type of that product. This would be Pacific Rose for Apple, Pinot Noir for Grape or Winter Trimph for Lettuce.
 
 1. Navigate to Admin Site from Home Page
 1. Under SKELETON cick Add Crop
