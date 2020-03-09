@@ -11,4 +11,4 @@
 1. Select the Site that the unique Diviner Number belongs to
 1. Click Save
 
-TODO:
+See Neutron probe for adding calibrations. The Diviners also have calibrations- These are to calibrate the difference between the units- for example if a diviner probe fails and it is replaced by another probe then the calibration would account for the difference between the two.
