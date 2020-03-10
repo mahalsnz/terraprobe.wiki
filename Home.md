@@ -23,6 +23,7 @@ Welcome to the soilmoisture wiki!
 * [Uploading Nuetron, Diviner and PRWin readings files](https://github.com/mahalsnz/soilmoisture/wiki/Uploading-Neutron,-Diviner-and-PRWin-readings-files)
 * [Adding a New Neutron Probe](https://github.com/mahalsnz/soilmoisture/wiki/Adding-a-New-Neutron-Probe)
 * [Adding a New Diviner Probe](https://github.com/mahalsnz/soilmoisture/wiki/Adding-a-New-Diviner-Probe)
+* [Adding a Manual Device for non Probe Reading such as Refill or Full Point](https://github.com/mahalsnz/soilmoisture/wiki/Adding-a-Manual-Device)
 * [Processing Probe Readings](https://github.com/mahalsnz/soilmoisture/wiki/Processing-Probe-Readings)
 
 ### Rainfall And Evapotranspiration (ET) data
