@@ -37,7 +37,7 @@ Sites may have a strategey to attain. Adding these will allow a strategy line to
 
 * [Adding a Strategy Type](https://github.com/mahalsnz/soilmoisture/wiki/Adding-a-Strategy-Type)
 * [Adding a Strategy Point](https://github.com/mahalsnz/soilmoisture/wiki/Adding-a-Strategy-Point)
-* [Adding a Strategy to a Site](https://github.com/mahalsnz/soilmoisture/wiki/Adding-a-Strategy-Site)
+* [Adding a Strategy to a Site](https://github.com/mahalsnz/soilmoisture/wiki/Adding-to-a-Strategy-Site)
 
 
 ## Developer Documentation and Help
