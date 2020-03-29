@@ -31,6 +31,15 @@ Welcome to the soilmoisture wiki!
 * [Adding Rainfall to Readings](https://github.com/mahalsnz/soilmoisture/wiki/Rainfall)
 * [Adding ET data](https://github.com/mahalsnz/soilmoisture/wiki/Et)
 
+### Strategies for Sites
+
+Sites may have a strategey to attain. Adding these will allow a strategy line to appear on the graph.
+
+* [Adding a Strategy Type](https://github.com/mahalsnz/soilmoisture/wiki/Adding-a-Strategy-Type)
+* [Adding a Strategy Point](https://github.com/mahalsnz/soilmoisture/wiki/Adding-a-Strategy-Point)
+* [Adding a Strategy to a Site](https://github.com/mahalsnz/soilmoisture/wiki/Adding-a-Strategy-Site)
+
+
 ## Developer Documentation and Help
 
 * [Software and Versions](https://github.com/mahalsnz/soilmoisture/wiki/Software-and-Versions)
