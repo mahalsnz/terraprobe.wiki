@@ -1,9 +1,9 @@
-*Note: only a Admin can add a new Technician*
+*Note: only an Admin can add a new Technician*
 
 ### Add Technician Group
 
 1. Navigate to admin area.
-1. Under `AUTHENTICATION AND AUTHORIZATION` click on `Groups`
+1. Under 'AUTHENTICATION AND AUTHORIZATION' click on 'Groups'
 1. Click the `ADD Group` button at the top-right of the screen
 1. Enter 'Technician' as the name and click Save.
 
