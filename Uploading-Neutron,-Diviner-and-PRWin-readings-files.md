@@ -20,7 +20,7 @@
 To get PRWIN readings data into the new Soil Moisture application you will need to use the PRWIN Print and Export facility. 
 1. In PRWIN -> File -> Print and Export -> Readings
 1. Select which Season, Technician and Sites you want to export.
-1. Select the File Options tab and make the selections you need. Here is a some screenshots to help.
+1. Select the File Options tab and make the selections you need. Here is a some screenshots to help.[[https://docs.google.com/document/d/14OzObmZXB6MLKTYjsQzEyDADfV5sL8c2jlb6sle16q0]]
 1. You should now have multiple TXT file on your laptop with the same structure as [https://github.com/mahalsnz/soilmoisture/blob/master/soil/skeleton/tests/files/S0000071.TXT](this)
 1. Navigate to the File Upload screen via the main menu
 1. Description is optional. Can be used to tag a set of uploads you do (eg. Load Last Season Data)
