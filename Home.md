@@ -39,6 +39,11 @@ Sites may have a strategey to attain. Adding these will allow a strategy line to
 * [Adding a Strategy Point](https://github.com/mahalsnz/soilmoisture/wiki/Adding-a-Strategy-Point)
 * [Adding a Strategy to a Site](https://github.com/mahalsnz/soilmoisture/wiki/Adding-a-Strategy-to-a-Site)
 
+### Calculations
+
+There are many processes that run calculations combining Terraprobe Reading data and other peripery data such as Rainfall and Site settings such as Plant Spacing. These processes can be run individually or as combinations but there is a flow that is best and some rely on others running beforehand.
+
+* [Calculation of Root Zones](https://github.com/mahalsnz/soilmoisture/wiki/Calculate-Rootzones)
 
 ## Developer Documentation and Help
 
