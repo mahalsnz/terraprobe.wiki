@@ -33,7 +33,7 @@ Welcome to the soilmoisture wiki!
 
 ### Strategies for Sites
 
-Sites may have a strategey to attain. Adding these will allow a strategy line to appear on the graph.
+Sites may have a strategey to attain. Adding these will allow two Strategy lines (an upper and lower) to appear on the graph.
 
 * [Adding a Strategy Type](https://github.com/mahalsnz/soilmoisture/wiki/Adding-a-Strategy-Type)
 * [Adding a Strategy Point](https://github.com/mahalsnz/soilmoisture/wiki/Adding-a-Strategy-Point)
