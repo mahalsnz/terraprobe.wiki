@@ -9,6 +9,7 @@ Once we get a good test suite of data to use (90%) we can dump it out in .json f
 ### Getting file up an AWS instance
 
 After dumping data on AWS instance run the below on your local machine.
+
 `scp -v -i ~/.ssh/fruition.pem ec2-user@54.66.215.2:/home/ec2-user/dev/soil/brendan20200506.json .`
 
 ### Importing data
