@@ -4,7 +4,7 @@ You can specify up to 3 root zones for each site and each site must have at leas
 [[images/site_rootzones.png]]
 
 ## Specifying Sites Depths
-You can specify up to 10 depths for each site and each site must have at least 1 depth specified. Each depth is linked to a horizontal equation (he) which should be in sequential order. Depths are between 0 and 120 centimeters and can be selected from the a list for each depth he.
+You can specify up to 10 depths for each site and each site must have at least 1 depth specified. Each depth is linked to a horizontal equation (he) which should be in sequential order. Depths are between 0 and 120 centimetres and can be selected from the a list for each depth.
 
 [[images/site_depths.png]]
 
