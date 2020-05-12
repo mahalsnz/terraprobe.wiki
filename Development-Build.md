@@ -2,25 +2,6 @@
 
 See Software and Versions for software to install locally. Only have an Ansible AWS build script so far for AWS Linux 2 so you can create one for your local machine whatever it is if you want using that script as a guide.
 
-### Software to Install
-
-* python3
-* git
-* postgres10
-* python-psycopg2
-* pip
-
-### Python Packages to install
-
-* Django
-* psycopg2
-* django-address
-* djangorestframework
-* rest-pandas
-* requests
-* django-crispy-forms
-* django-extensions
-
 ### Database
 
 Create soil database in postgres
