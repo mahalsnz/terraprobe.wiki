@@ -7,4 +7,12 @@
 
 [[images/site_strategy.png]]
 
-[Strategy Example and Calculator spreadsheet ](https://docs.google.com/spreadsheets/d/1tz9kwkICMXdLSLKCksOVytjTV0hg3SUFZ7Ng4uPwVWA)
+## Calculating Strategy path
+
+1. A Strategy Line on a Graph will always start at the Sites Season Start date for both Upper and Lower Limits. This does not need to be entered into as a Strategy Point.
+1. After that it is the Critical Dates specified for a Site for that Season that will determine the Strategy Line on a Graph.
+
+* [Envy Site Spreadsheet](https://docs.google.com/spreadsheets/d/1iT6-2xlBCdmmpUORK9QvtKXnVr4VGEbjYR4MTXZjWwk)
+* [Strategy Example and Calculator spreadsheet ](https://docs.google.com/spreadsheets/d/1tz9kwkICMXdLSLKCksOVytjTV0hg3SUFZ7Ng4uPwVWA)
+
+
