@@ -1,3 +1,22 @@
+## VSW versus Count
+Terraprobe stores either uncalibrated VSW (Volumetric Soil Water) or uncalibrated Count values for a reading in the database. This is important as different Probe types report either uncalibrated VSW or uncalibrated Count values and we cannot generate a Count from a VSW.
+
+However we can generate a calibrated VSW from a Count value with the folowing formula. The forumlas to get the calibrated values are: 
+**Calibrated VSW** = Uncalibrated Count * Slope / Intercept Note: Slope and Intercept are from the calibrations of a Nuetron Probe)
+**Calibrated VSW** = Uncalibrated VSW * Slope / Intercept Note: Slope and Intercept are from the calibrations of a Diviner Probe)
+
+### Calibrated VSW value
+
+Where possible the user of Terraprobe wll only see the calibrated VSW value. The only places to see uncalibrated counts or vsw's is in the Readings Admin screen.
+
+### Values uploaded by the differnet files
+For the different file uploads the following reading values are uploaded:
+* Neutron stores uncalibrated Count values and need a Probe with calbrations defined.
+* Diviner stores uncalibrated VSW values and need a Probe with calbrations defined.
+* PRWIN stores calibrated VSW values and are automatically uploaded against the Manual Probe which has Slope set to 1 and Intercept set to 0. (so it is also an uncalibrated value as well really).
+
+
+
 ## Neutron Probe
 1. [Connect probe, laptop, which software etc]
 1. You should now have a CSV file on your laptop with the same structure as [https://github.com/mahalsnz/soilmoisture/blob/master/soil/skeleton/tests/files/neutron_probe_test_upload_3_sites.csv](this)
