@@ -1,9 +1,11 @@
 ## VSW versus Count
 Terraprobe stores either uncalibrated VSW (Volumetric Soil Water) or uncalibrated Count values for a reading in the database. This is important as different Probe types report either uncalibrated VSW or uncalibrated Count values and we cannot generate a Count from a VSW.
 
-However we can generate a calibrated VSW from a Count value with the folowing formula. The forumlas to get the calibrated values are: 
-**Calibrated VSW** = Uncalibrated Count * Slope / Intercept Note: Slope and Intercept are from the calibrations of a Nuetron Probe)
-**Calibrated VSW** = Uncalibrated VSW * Slope / Intercept Note: Slope and Intercept are from the calibrations of a Diviner Probe)
+However we can generate a calibrated VSW from a Count value with the folowing formula. The forumlas to get the calibrated values are:
+
+**Calibrated VSW** = Uncalibrated Count * Slope / Intercept _Note: Slope and Intercept are from the calibrations of a Nuetron Probe_
+
+**Calibrated VSW** = Uncalibrated VSW * Slope / Intercept _Note: Slope and Intercept are from the calibrations of a Diviner Probe_
 
 ### Calibrated VSW value
 
@@ -14,8 +16,6 @@ For the different file uploads the following reading values are uploaded:
 * Neutron stores uncalibrated Count values and need a Probe with calbrations defined.
 * Diviner stores uncalibrated VSW values and need a Probe with calbrations defined.
 * PRWIN stores calibrated VSW values and are automatically uploaded against the Manual Probe which has Slope set to 1 and Intercept set to 0. (so it is also an uncalibrated value as well really).
-
-
 
 ## Neutron Probe
 1. [Connect probe, laptop, which software etc]
@@ -36,7 +36,10 @@ For the different file uploads the following reading values are uploaded:
 1. Click the Upload button and you will either get success messages or error messages. Check below on how to fix error messages.
 
 ## PRWIN Readings
-To get PRWIN readings data into the new Soil Moisture application you will need to use the PRWIN Print and Export facility. 
+To get PRWIN readings data into the new Soil Moisture application you will need to use the PRWIN Print and Export facility.
+
+As opposed to Nuetron and Diviner uploads, PRWINuploads include the Full Point and Refill readings for a site as well as any irrigation type fields like Meter,Effective Rain, DWU etc.
+
 1. In PRWIN -> File -> Print and Export -> Readings
 1. Select which Season, Technician and Sites you want to export.
 1. Select the File Options tab and make the selections you need. Here is a some screenshots to help.[[https://docs.google.com/document/d/14OzObmZXB6MLKTYjsQzEyDADfV5sL8c2jlb6sle16q0]]
