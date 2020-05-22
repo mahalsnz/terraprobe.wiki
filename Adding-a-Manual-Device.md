@@ -10,7 +10,7 @@ These non Probe reading types have various readings over depths that are entered
 1. Click Save
 
 ## Manual Device Calibration
-1. Under SKELETON cick Add Calibration.
+1. Under SKELETON click Add Calibration.
 1. Select the 'Manual'
 1. For first calibration the soil type will be 1. The second calibration 2. Enter 10 calibrations records for the manual device.
 1. The Period From use todays date, or something well in the past. Leave Period To empty.
