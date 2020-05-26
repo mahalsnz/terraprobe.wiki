@@ -25,6 +25,7 @@ Welcome to the soilmoisture wiki!
 * [Adding a New Diviner Probe](https://github.com/mahalsnz/soilmoisture/wiki/Adding-a-New-Diviner-Probe)
 * [Adding a Manual Device for non Probe Reading such as Refill or Full Point](https://github.com/mahalsnz/soilmoisture/wiki/Adding-a-Manual-Device)
 * [Processing Probe Readings](https://github.com/mahalsnz/soilmoisture/wiki/Processing-Probe-Readings)
+* [OnSite Readings (Meter and Rain)](https://github.com/mahalsnz/soilmoisture/wiki/OnSite-Readings)
 
 ### Rainfall And Evapotranspiration (ET) data
 
