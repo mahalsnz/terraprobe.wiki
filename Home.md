@@ -52,7 +52,7 @@ There are many processes that run calculations combining Terraprobe Reading data
 * [Development Build](https://github.com/mahalsnz/soilmoisture/wiki/Development-Build)
 * [Development Workflow](https://github.com/mahalsnz/soilmoisture/wiki/Development-Workflow)
 * [Database Test Data and Backups](https://github.com/mahalsnz/soilmoisture/wiki/Database---Test-Data-and-Backups)
-* [Helpful Hints](https://github.com/mahalsnz/soilmoisture/wiki/Helpfuk-Hints)
+* [Helpful Hints](https://github.com/mahalsnz/soilmoisture/wiki/Helpful-Hints)
 * [Project Conventions](https://github.com/mahalsnz/soilmoisture/wiki/Project-Conventions)
 
 
