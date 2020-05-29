@@ -1,25 +1,17 @@
 The On-Site readings page is designed to be used on a Smartphone offline to enter Meter and Rain readings for a site.
 
 Enter the Site Number and click on the Site you want to post a reading for.
-This will bring up the previous reading for the Site for:
-* Date
-* Meter
-* Rain
+This will bring up the last weeks Reading Date and Meter Reading for the Site.
 
-Now select the Date, Rain and Meter reading you want to record and click the Submit button.
+Now fill out the Date, Rain and Meter reading you want to record and click the Submit button. Date defaults to todays date and Meter defaults to last weeks reading.
 
-This will save these readings to a temporary database. The chances are the Probe readings for that date have not been saved yet so the Onsite readings need to wait to these are uploaded first.
+This will save these readings to a temporary database if you are offline and to the main database if you are online.
  
 ### Reset Meter
 
-Often a Site's meter reading needs to be reset. This causes all other meter readings for the site in that season to change so use this carefully.
-Enter the new meter reading and click Reset Meter.
-Again this will save the reset to a temporary database that will need to wait till the Probe readings for that date to be uploaded.
-This will then instigate a series of events.
-1. All previous meter readings for that site and season will be reduced by the difference between ????
-1. 
-1. All derived calculated fields that rely on a difference in meter readings such as irrigation will be recalculated by running Process Meter, Process Daily Water Use and Process Rain again ????
+Often a Site's meter reading needs to be reset because of equipment failure. All you need to do is put the reading of the meter in as normal. This will be a number a lot less than the previous weeks reading. This is ok.
 
+When it comes to processing the meter reading, if the difference between last week and this week is less than -1, the system will realise that this is a faulty meter and data cannot be derived between the reset and previous meter reading. This will cause zero's for the derived fields that depend on this for that weeks reading.
 
 
 
