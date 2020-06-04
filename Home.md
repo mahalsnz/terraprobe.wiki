@@ -4,7 +4,7 @@ Welcome to the Terraprobe wiki!
 
 ### Requesting Changes or Help with Terraprobe
 
-* [How to Create a Ticket](https://github.com/mahalsnz/soilmoisture/wiki/Create-Ticket)
+* [How to Create a Terraprobe Work Ticket](https://github.com/mahalsnz/soilmoisture/wiki/Create-Terraprobe-Work-Ticket)
 
 ### Set Up
 
