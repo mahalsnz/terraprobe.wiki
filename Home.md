@@ -1,6 +1,10 @@
-Welcome to the soilmoisture wiki!
+Welcome to the Terraprobe wiki!
 
 ## User Documentation and Help
+
+### Requesting Changes or Help with Terraprobe
+
+* [How to Create a Ticket](https://github.com/mahalsnz/soilmoisture/wiki/Create-Ticket)
 
 ### Set Up
 
