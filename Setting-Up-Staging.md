@@ -18,6 +18,8 @@ Edit /etc/nginx/nginx.conf and add
 http {
     include /home/projects/educa/config/nginx.conf;
 
+manage.py migrate --noinput --settings=soil.settings.staging --pythonpath=/home/soil/src/soil
+
 Collect static files after adding to settings STATIC_ROOT = os.path.join(BASE_DIR, 'static/')
 
 python manage.py collectstatic
