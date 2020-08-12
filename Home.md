@@ -2,11 +2,9 @@ Welcome to the Terraprobe wiki!
 
 ## Sites
 
-[Staging](http://staging.terraprobe.mahal.co.nz:8000/) | Hortplus |
+[Staging](https://staging.terraprobe.mahal.co.nz/) | Hortplus |
 
-[Test](http://test.terraprobe.mahal.co.nz:8000/) | Angus |
-
-[Dev](http://dev.terraprobe.mahal.co.nz:8000/) | Brendan |
+[Dev](http://dev.terraprobe.mahal.co.nz:8000/) | Brendan & Angus |
 
 ## User Documentation and Help
 
