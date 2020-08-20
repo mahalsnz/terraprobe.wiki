@@ -4,13 +4,15 @@ Once we get a good test suite of data to use (90%) we can dump it out in .json f
 
 ### Dumping data
 
-`python manage.py dumpdata --exclude auth.permission --exclude document --exclude graphs --exclude contenttypes --exclude skeleton.seasonstartend --indent 2 > skeleton/dumps/latest.json`
+`python manage.py dumpdata --exclude auth.permission --exclude document --exclude graphs --exclude contenttypes --exclude skeleton.seasonstartend --indent 2 > skeleton/dumps/latest.json --settings=soil.settings.dev`
 
 ### Getting file up an AWS instance
 
 After dumping data on AWS instance run the below on your local machine.
 
-`scp -v -i ~/.ssh/fruition.pem ec2-user@54.66.215.2:/home/ec2-user/dev/soil/brendan20200506.json .`
+`scp -v -i ~/.ssh/byron_mahals.pem ec2-user@3.105.176.241:/home/ec2-user/dev/soil/brendan20200821.json .`
+
+Best then to commit to source code.
 
 ### Importing data
 
