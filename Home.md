@@ -4,7 +4,7 @@ Welcome to the Terraprobe wiki!
 
 [Staging](https://staging.terraprobe.mahal.co.nz/) | Hortplus |
 
-[Dev](http://dev.terraprobe.mahal.co.nz:8000/) | Brendan & Angus |
+[Dev](https://dev.terraprobe.mahal.co.nz) | Brendan & Angus |
 
 ## User Documentation and Help
 
