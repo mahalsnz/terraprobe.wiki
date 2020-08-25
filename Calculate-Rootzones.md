@@ -16,7 +16,7 @@ The rules for calculating a Root Zone are:
 
 * If there is a gap between 10cm increments and we know the two readings either side of that gap, we total those two readings and then divide by 2 to get a _linear interpolated value_. eg Probe VSW reading for depth 60 of 31.2 and Probe VSW reading for depth 80 of 25.3 for a site that does not have have a depth_he for 70 **adds** 28.25 **to total root zone**
 
-* If there is a gap between 10cm increments and we know only one reading either side of that gap, we use that known reading to get a _interpolated value_. eg Probe VSW reading for depth 20 of 43.6 and no known reading for depth 0 for a site that does not have have a depth_he for 10 **adds** 43.6 **to total root zone**
+* If there is a gap between 10cm increments and we know only one reading either side of that gap, we use that known reading to get a _interpolated value_. eg Probe VSW reading for depth 20 of 43.6 and no known reading for depth 10 for a site that does not have a depth_he for 10 **adds** 43.6 **to total root zone**
 
 Once these rules are applied to each depth between a root zone in increments you will have 
 
