@@ -10,7 +10,7 @@ Once we get a good test suite of data to use (90%) we can dump it out in .json f
 
 After dumping data on AWS instance run the below on your local machine.
 
-`scp -v -i ~/.ssh/byron_mahals.pem ec2-user@3.105.176.241:/home/ec2-user/dev/soil/brendan20200821.json .`
+`scp -v -i ~/.ssh/byron_mahals.pem ubuntu@dev.terraprobe.mahal.co.nz:/home/soil/src/soil/brendan20200821.json .`
 
 Best then to commit to source code.
 
