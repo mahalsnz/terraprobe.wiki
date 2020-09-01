@@ -43,17 +43,18 @@ CSRF_COOKIE_SECURE = True
 
 ## Certificates with Certbot
 
-sudo snap install --classic certbot
-sudo certbot certonly --nginx
+`sudo snap install --classic certbot`
+
+`sudo certbot certonly --nginx`
 
 Then updated /home/soil/src/soil/config/nginx.conf
 
-server {
-    listen       80;
-    listen               443 ssl;
-    ssl_certificate      /etc/letsencrypt/live/staging.terraprobe.mahal.co.nz/cert.pem;
-    ssl_certificate_key  /etc/letsencrypt/live/staging.terraprobe.mahal.co.nz/privkey.pem;
-    server_name  staging.terraprobe.mahal.co.nz;
+`server {`
+    `listen       80;`
+    `listen               443 ssl;`
+    `ssl_certificate      /etc/letsencrypt/live/staging.terraprobe.mahal.co.nz/cert.pem;`
+    `ssl_certificate_key  /etc/letsencrypt/live/staging.terraprobe.mahal.co.nz/privkey.pem;`
+    `server_name  staging.terraprobe.mahal.co.nz;`
 .....
 
 
