@@ -27,7 +27,7 @@ manage.py migrate --noinput --settings=soil.settings.staging --pythonpath=/home/
 
 Collect static files after adding to settings STATIC_ROOT = os.path.join(BASE_DIR, 'static/')
 
-python manage.py collectstatic
+python manage.py collectstatic --settings=soil.settings.staging
 
 Update config/ngnix.conf
 
