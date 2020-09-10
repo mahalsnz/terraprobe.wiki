@@ -3,6 +3,7 @@
 Ansible command from deployment directory.
 
 `cd deployment/staging/ansible`
+
 `ansible-playbook -i hosts aws.yml -e 'ansible_python_interpreter=/usr/bin/python3' --ask-vault-pass aws_keys.yml -vv`
 
 Install uwsgi
