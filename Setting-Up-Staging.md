@@ -6,9 +6,7 @@ Ansible command from deployment directory.
 
 `ansible-playbook -i hosts aws.yml -e 'ansible_python_interpreter=/usr/bin/python3' --ask-vault-pass aws_keys.yml -vv`
 
-Install uwsgi
 
-pip install uwsgi==2.0.18
 
 Edit the config/uwsgi.ini then run 
 
@@ -63,6 +61,12 @@ Then updated /home/soil/src/soil/config/nginx.conf
 
 python manage.py collectstatic --settings=soil.settings.staging
 
-uwsgi --ini config/uwsgi.ini
+uwsgi --ini config/uwsgi.ini &
+
+Need to get commands for starting and stopping
+
+ps -aux | grep uwsgi
+
+kill -9
 
 sudo service nginx start
