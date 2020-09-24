@@ -33,3 +33,5 @@ Migrate database
 Import data
 
 `python manage.py loaddata skeleton/dumps/latest.json`
+
+python manage.py dumpdata -e=skeleton.calibration -e=skeleton.probe -e=skeleton.varietyseasontemplate -e=skeleton.variety -e=skeleton.crop -e=skeleton.product -e=skeleton.weatherstation -e=skeleton.season -e=skeleton.criticaldate -e=skeleton.criticaldatetype -e=skeleton.farm -e=skeleton.etreading -e=skeleton.kcreading -e=skeleton.strategy -e=skeleton.strategytype -e=skeleton.reading -e=skeleton.readingtype -e=sessions -e=admin -e=address --exclude skeleton.site --exclude=auth --exclude skeleton.document --exclude graphs --exclude contenttypes --exclude skeleton.seasonstartend --indent 2 > diviners.json --settings=soil.settings.dev
