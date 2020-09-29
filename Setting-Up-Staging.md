@@ -73,6 +73,10 @@ kill -9
 
 sudo service nginx start
 
-Running SQL files
+### Running SQL files
 
 psql --host=prod-terraprobe.cqa7v3kttxp3.ap-southeast-2.rds.amazonaws.com --port=5432 --username=soiladmin --password --dbname=soil -f update_strategy_view.sql
+
+### Getting CSV
+postgres=# \c soil
+soil=# \copy (Select * From skeleton_season) To '/tmp/test.csv' With CSV
