@@ -91,3 +91,15 @@ It will compare mahalsnz master branch to your master branch.
 Make a comment and assign pull request to mahalsnz.
 
 mahalsnz user will then merge pull request.
+
+## Detached Head
+
+git reflog
+
+get latest checkin (eg. 5c77598)
+
+git checkout -b temp-branch 5c77598
+
+cit checkout master
+
+git push upstream master
