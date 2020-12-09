@@ -69,7 +69,7 @@ Need to get commands for starting and stopping
 
 ps -aux | grep uwsgi
 
-kill -9
+sudo pkill -f uwsgi -9
 
 sudo service nginx start
 
