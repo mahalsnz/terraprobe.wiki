@@ -63,7 +63,7 @@ Then updated /home/soil/src/soil/config/nginx.conf
 
 python manage.py collectstatic --settings=soil.settings.staging
 
-uwsgi --ini config/uwsgi.ini &
+uwsgi --ini config/uwsgi.ini >/dev/null &
 
 Need to get commands for starting and stopping
 
