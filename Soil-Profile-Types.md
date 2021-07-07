@@ -20,5 +20,49 @@ Every Site can have a Rooting Barrier. This should correspond to a depth that ha
 
 [[images/site_rooting_barrier.png]]
 
+## Getting Soil Profiles through the Site API
+
+Each profile corresponds to a depth (horizontal equation). You need to match that to the profile. eg profile1 corresponds to depth1
+
+
+    "profile1": {
+        "name": "Loam",
+        "color": "#e1e41b"
+    },
+    "profile2": {
+        "name": "Loam",
+        "color": "#e1e41b"
+    },
+    "profile3": {
+        "name": "Silt",
+        "color": "#6e5959"
+    },
+    "profile4": {
+        "name": "Organic",
+        "color": "#0a9e14"
+    },
+    "profile5": {
+        "name": "Loam",
+        "color": "#e1e41b"
+    },
+    "profile6": {
+        "name": "Clay",
+        "color": "#868383"
+    },
+    "profile7": {
+        "name": "Clay",
+        "color": "#868383"
+    },
+    "profile8": {
+        "name": "Organic",
+        "color": "#0a9e14"
+    },
+    "profile9": null,
+    "profile10": null,
+
+`
+
+For the Graph displaying the Soil Profile of a site, it creates an object like the below to create the image.
+
 
 
