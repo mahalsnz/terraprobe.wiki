@@ -1,6 +1,18 @@
-Welcome to the soilmoisture wiki!
+Welcome to the Terraprobe wiki!
+
+## Sites
+
+[Production](https://terraprobe.mahal.co.nz) | Loading Last Season Data |
+
+[Staging](https://staging.terraprobe.mahal.co.nz/) | Hortplus |
+
+[Dev](https://dev.terraprobe.mahal.co.nz) | Brendan & Angus |
 
 ## User Documentation and Help
+
+### Requesting Changes or Help with Terraprobe
+
+* [How to Create a Terraprobe Work Ticket](https://github.com/mahalsnz/soilmoisture/wiki/Create-Terraprobe-Work-Ticket)
 
 ### Set Up
 
@@ -15,7 +27,7 @@ Welcome to the soilmoisture wiki!
 
 * [Adding an address](https://github.com/mahalsnz/soilmoisture/wiki/Adding-an-address)
 * [Adding A Farm](https://github.com/mahalsnz/soilmoisture/wiki/Adding-New-Farms)
-* [Adding A Crop](https://github.com/mahalsnz/soilmoisture/wiki/Adding-a-New-Crop)
+* [Adding A Product](https://github.com/mahalsnz/soilmoisture/wiki/Adding-a-New-Product)
 * [Adding A Site](https://github.com/mahalsnz/soilmoisture/wiki/Adding-a-New-Site)
 
 ### Readings
@@ -25,6 +37,7 @@ Welcome to the soilmoisture wiki!
 * [Adding a New Diviner Probe](https://github.com/mahalsnz/soilmoisture/wiki/Adding-a-New-Diviner-Probe)
 * [Adding a Manual Device for non Probe Reading such as Refill or Full Point](https://github.com/mahalsnz/soilmoisture/wiki/Adding-a-Manual-Device)
 * [Processing Probe Readings](https://github.com/mahalsnz/soilmoisture/wiki/Processing-Probe-Readings)
+* [OnSite Readings (Meter and Rain)](https://github.com/mahalsnz/soilmoisture/wiki/OnSite-Readings)
 
 ### Rainfall And Evapotranspiration (ET) data
 
@@ -45,13 +58,5 @@ There are many processes that run calculations combining Terraprobe Reading data
 
 * [Calculation of Root Zones](https://github.com/mahalsnz/soilmoisture/wiki/Calculate-Rootzones)
 
-## Developer Documentation and Help
-
-* [Software and Versions](https://github.com/mahalsnz/soilmoisture/wiki/Software-and-Versions)
-* [Development Build](https://github.com/mahalsnz/soilmoisture/wiki/Development-Build)
-* [Development Workflow](https://github.com/mahalsnz/soilmoisture/wiki/Development-Workflow)
-* [Database Test Data and Backups](https://github.com/mahalsnz/soilmoisture/wiki/Database---Test-Data-and-Backups)
-* [Helpful Hints](https://github.com/mahalsnz/soilmoisture/wiki/Helpfuk-Hints)
-* [Project Conventions](https://github.com/mahalsnz/soilmoisture/wiki/Project-Conventions)
 
 

@@ -7,7 +7,7 @@ Make sure the Farm that the Site is part of has already been added.
 * Farm
 * Technician
 * Name
-* Crop
+* Product
 
 However you are not going to get the results you want without filling in most of the other fields.
 
@@ -15,4 +15,4 @@ However you are not going to get the results you want without filling in most of
 Each Site has to have the below to function properly in a season
 
 1. A Season Start date and Season End date
-2. A Full Point and Refill reading type within that season
+2. A Full Point and Refill Reading Type within that season

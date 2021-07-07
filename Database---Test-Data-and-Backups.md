@@ -4,7 +4,15 @@ Once we get a good test suite of data to use (90%) we can dump it out in .json f
 
 ### Dumping data
 
-`python manage.py dumpdata --exclude auth.permission --exclude document --exclude graphs --exclude contenttypes --exclude skeleton.seasonstartend --indent 2 > skeleton/dumps/latest.json`
+`python manage.py dumpdata --exclude auth.permission --exclude skeleton.document --exclude graphs --exclude contenttypes --exclude skeleton.seasonstartend --indent 2 > /tmp/prod_20210616.json --settings=soil.settings.prod`
+
+### Getting file up an AWS instance
+
+After dumping data on AWS instance run the below on your local machine.
+
+`scp -v -i ~/.ssh/byron_mahals.pem ubuntu@dev.terraprobe.mahal.co.nz:/home/soil/src/soil/brendan20200821.json .`
+
+Best then to commit to source code.
 
 ### Importing data
 
@@ -25,3 +33,4 @@ Migrate database
 Import data
 
 `python manage.py loaddata skeleton/dumps/latest.json`
+

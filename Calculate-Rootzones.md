@@ -4,7 +4,7 @@ You can specify up to 3 root zones for each site and each site must have at leas
 [[images/site_rootzones.png]]
 
 ## Specifying Sites Depths
-You can specify up to 10 depths for each site and each site must have at least 1 depth specified. Each depth is linked to a horizontal equation (he) which should be in sequential order. Depths are between 0 and 120 centimeters and can be selected from the a list for each depth he.
+You can specify up to 10 depths for each site and each site must have at least 1 depth specified. Each depth is linked to a horizontal equation (he) which should be in sequential order. Depths are between 0 and 120 centimetres and can be selected from the a list for each depth.
 
 [[images/site_depths.png]]
 
@@ -16,7 +16,7 @@ The rules for calculating a Root Zone are:
 
 * If there is a gap between 10cm increments and we know the two readings either side of that gap, we total those two readings and then divide by 2 to get a _linear interpolated value_. eg Probe VSW reading for depth 60 of 31.2 and Probe VSW reading for depth 80 of 25.3 for a site that does not have have a depth_he for 70 **adds** 28.25 **to total root zone**
 
-* If there is a gap between 10cm increments and we know only one reading either side of that gap, we use that known reading to get a _interpolated value_. eg Probe VSW reading for depth 20 of 43.6 and no known reading for depth 0 for a site that does not have have a depth_he for 10 **adds** 43.6 **to total root zone**
+* If there is a gap between 10cm increments and we know only one reading either side of that gap, we use that known reading to get a _interpolated value_. eg Probe VSW reading for depth 20 of 43.6 and no known reading for depth 10 for a site that does not have a depth_he for 10 **adds** 43.6 **to total root zone**
 
 Once these rules are applied to each depth between a root zone in increments you will have 
 

@@ -13,9 +13,9 @@ This describes from a blank database what is required to get up and running. Thi
 
 [Add Farm](https://github.com/mahalsnz/soilmoisture/wiki/Adding-New-Farms)
 
-### Add Crops
+### Add Products
 
-[Add Crop](https://github.com/mahalsnz/soilmoisture/wiki/Adding-a-New-Crop)
+[Add Product](https://github.com/mahalsnz/soilmoisture/wiki/Adding-a-New-Product)
 
 ### Add Technicians
 
