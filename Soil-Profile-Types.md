@@ -60,11 +60,11 @@ Each profile corresponds to a depth (horizontal equation). You need to match tha
     "profile9": null,
     "profile10": null,
 
-`
+
 
 For the Graph displaying the Soil Profile of a site, it creates an object like the below to create the image.
 
-`
+
 [
     {
         "name": "Silt",
@@ -107,4 +107,4 @@ For the Graph displaying the Soil Profile of a site, it creates an object like t
         "depth": 120
     }
 ]
-`
+
