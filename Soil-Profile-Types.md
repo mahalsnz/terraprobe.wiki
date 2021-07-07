@@ -64,5 +64,47 @@ Each profile corresponds to a depth (horizontal equation). You need to match tha
 
 For the Graph displaying the Soil Profile of a site, it creates an object like the below to create the image.
 
-
-
+`
+[
+    {
+        "name": "Silt",
+        "color": "#787373",
+        "depth": 20
+    },
+    {
+        "name": "Loam",
+        "color": "#c3b822",
+        "depth": 30
+    },
+    {
+        "name": "Silt",
+        "color": "#787373",
+        "depth": 40
+    },
+    {
+        "name": "Silt",
+        "color": "#787373",
+        "depth": 50
+    },
+    {
+        "name": "Silt",
+        "color": "#787373",
+        "depth": 60
+    },
+    {
+        "name": "Loam",
+        "color": "#c3b822",
+        "depth": 80
+    },
+    {
+        "name": "Loam",
+        "color": "#c3b822",
+        "depth": 100
+    },
+    {
+        "name": "Loam",
+        "color": "#c3b822",
+        "depth": 120
+    }
+]
+`
