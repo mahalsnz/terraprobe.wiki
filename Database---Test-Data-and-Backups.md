@@ -4,7 +4,7 @@ Once we get a good test suite of data to use (90%) we can dump it out in .json f
 
 ### Dumping data
 
-`python manage.py dumpdata --exclude auth.permission --exclude skeleton.document --exclude graphs --exclude contenttypes --exclude skeleton.seasonstartend --indent 2 > /tmp/prod_20210616.json --settings=soil.settings.prod`
+`python manage.py dumpdata --exclude admin.logentry --exclude auth.permission --exclude skeleton.document --exclude graphs --exclude contenttypes --exclude skeleton.seasonstartend --indent 2 > /tmp/prod_20210616.json --settings=soil.settings.prod`
 
 ### Getting file up an AWS instance
 
