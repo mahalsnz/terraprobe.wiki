@@ -48,5 +48,5 @@ vars
     _keypair: fruition_
     region: ap-southeast-2
     count: 1
-1. ansible-playbook -i hosts -vv aws_provisioning.yml --ask-vault-pass aws_keys.yml
+1. ```ansible-playbook aws.yml -e 'ansible_python_interpreter=/usr/bin/python3' --ask-vault-pass```
 1. Enter password
