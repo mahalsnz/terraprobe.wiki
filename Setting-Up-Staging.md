@@ -19,8 +19,10 @@ sudo apt-get install nginx
 Edit the config/ngnix.conf
 
 Edit /etc/nginx/nginx.conf and add 
-http {
-    include /home/projects/educa/config/nginx.conf;
+
+`http {
+    /home/soil/src/soil/config/nginx.conf;
+    include /home/projects/educa/config/nginx.conf;`
 
 manage.py migrate --noinput --settings=soil.settings.staging --pythonpath=/home/soil/src/soil
 
