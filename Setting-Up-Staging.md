@@ -12,13 +12,19 @@ Edit the config/uwsgi.ini then run
 
 uwsgi --ini config/uwsgi.ini
 
-Install ngnix
+## Install ngnix
 
 sudo apt-get install nginx
 
-Edit the config/ngnix.conf
+## Install certbot
 
-Edit /etc/nginx/nginx.conf and add 
+See below
+
+This will take you through generating an ssl certificate and installing them to /etc/letsencrypt/live/
+
+## Edit the config/ngnix.conf
+
+Edit /etc/nginx/nginx.conf and add where the soil projects nginx configuration is. If this is there before you generate the ssl certs you are in trouble.
 
 `http {
     /home/soil/src/soil/config/nginx.conf;
