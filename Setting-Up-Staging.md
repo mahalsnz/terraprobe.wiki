@@ -52,7 +52,7 @@ CSRF_COOKIE_SECURE = True
 
 `sudo snap install --classic certbot`
 
-`sudo certbot certonly --nginx`
+`sudo certbot --nginx`
 
 Then updated /home/soil/src/soil/config/nginx.conf
 
@@ -66,6 +66,7 @@ Then updated /home/soil/src/soil/config/nginx.conf
     `server_name  staging.terraprobe.mahal.co.nz;`
 .....
 
+Also see https://certbot.eff.org/instructions?ws=nginx&os=ubuntufocal
 
 ## Running
 
