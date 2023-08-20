@@ -1,3 +1,42 @@
+Update DNS Route to correct IP address
+
+
+As ubuntu
+
+```
+sudo snap install --classic certbot
+sudo vim /etc/nginx/nginx.conf
+remove include /home/soil/src/soil/config/nginx.conf; from file
+sudo certbot --nginx
+Requesting a certificate for staging.terraprobe.mahal.co.nz
+
+Successfully received certificate.
+Certificate is saved at: /etc/letsencrypt/live/staging.terraprobe.mahal.co.nz/fullchain.pem
+Key is saved at:         /etc/letsencrypt/live/staging.terraprobe.mahal.co.nz/privkey.pem
+This certificate expires on 2023-11-18.
+These files will be updated when the certificate renews.
+Certbot has set up a scheduled task to automatically renew this certificate in the background.
+
+Deploying certificate
+Could not install certificate
+NEXT STEPS:
+- The certificate was saved, but could not be installed (installer: nginx). After fixing the error shown below, try installing it again by running:
+  certbot install --cert-name staging.terraprobe.mahal.co.nz
+
+Could not automatically find a matching server block for staging.terraprobe.mahal.co.nz. Set the `server_name` directive to use the Nginx installer.
+
+sudo vim /etc/nginx/nginx.conf
+add include /home/soil/src/soil/config/nginx.conf;
+```
+
+```
+sudo -su soil
+cd /home/soil
+source ~/.profile
+soil@staging:~/src/soil$ vim config/nginx.conf
+Add 
+```
+
 ## home/soil/src/soil/config/uwsgi.ini
 
 ```
