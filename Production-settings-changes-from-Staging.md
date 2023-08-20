@@ -18,7 +18,8 @@ chmod-socket = 666
 
 ## /home/soil/src/soil/config/nginx.conf
 
-`# Default nginx config at /etc/nginx/nginx.conf
+```
+# Default nginx config at /etc/nginx/nginx.conf
 # the upstream component nginx needs to connect to
 upstream soil {
     server      unix:///tmp/soil.sock;
@@ -59,5 +60,6 @@ server {
     return 404; # managed by Certbot
 
 
-}`
+}
+```
 
