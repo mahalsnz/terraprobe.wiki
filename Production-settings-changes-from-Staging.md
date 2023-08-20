@@ -1,18 +1,18 @@
 ## home/soil/src/soil/config/uwsgi.ini
 
-`[uwsgi]
-# variables
-projectname = soil
-base = /home/soil/src/soil
-# configuration
-master = true
-processes = 8
-pythonpath = %(base)
-chdir = %(base)
-env = DJANGO_SETTINGS_MODULE=%(projectname).settings.prod
-module = %(projectname).wsgi:application
-socket = /tmp/%(projectname).sock
-chmod-socket = 666`
+`[uwsgi]`
+`# variables`
+`projectname = soil`
+`base = /home/soil/src/soil`
+`# configuration`
+`master = true`
+`processes = 8`
+`pythonpath = %(base)`
+`chdir = %(base)`
+`env = DJANGO_SETTINGS_MODULE=%(projectname).settings.prod`
+`module = %(projectname).wsgi:application`
+`socket = /tmp/%(projectname).sock`
+`chmod-socket = 666`
 
 ## /home/soil/src/soil/config/nginx.conf
 
