@@ -1,6 +1,6 @@
 ## home/soil/src/soil/config/uwsgi.ini
 
-[uwsgi]
+`[uwsgi]
 # variables
 projectname = soil
 base = /home/soil/src/soil
@@ -12,11 +12,11 @@ chdir = %(base)
 env = DJANGO_SETTINGS_MODULE=%(projectname).settings.prod
 module = %(projectname).wsgi:application
 socket = /tmp/%(projectname).sock
-chmod-socket = 666
+chmod-socket = 666`
 
 ## /home/soil/src/soil/config/nginx.conf
 
-# Default nginx config at /etc/nginx/nginx.conf
+`# Default nginx config at /etc/nginx/nginx.conf
 # the upstream component nginx needs to connect to
 upstream soil {
     server      unix:///tmp/soil.sock;
@@ -57,5 +57,5 @@ server {
     return 404; # managed by Certbot
 
 
-}
+}`
 
