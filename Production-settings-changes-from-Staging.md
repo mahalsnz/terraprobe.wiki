@@ -32,7 +32,8 @@ cd /home/soil
 source ~/.profile
 soil@staging:~/src/soil$ vim config/nginx.conf
 Add
-/etc/letsencrypt/live/staging.terraprobe.mahal.co.nz/cert.pem; ssl_certificate_key  /etc/letsencrypt/live/staging.terraprobe.mahal.co.nz/privkey.pem; server_name  
+ssl_certificate /etc/letsencrypt/live/staging.terraprobe.mahal.co.nz/cert.pem; ssl_certificate_key  
+ssl_certificate_key /etc/letsencrypt/live/staging.terraprobe.mahal.co.nz/privkey.pem; server_name  
 ```
 
 As ubuntu
