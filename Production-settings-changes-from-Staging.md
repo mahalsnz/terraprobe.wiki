@@ -24,9 +24,6 @@ NEXT STEPS:
   certbot install --cert-name staging.terraprobe.mahal.co.nz
 
 Could not automatically find a matching server block for staging.terraprobe.mahal.co.nz. Set the `server_name` directive to use the Nginx installer.
-
-sudo vim /etc/nginx/nginx.conf
-add include /home/soil/src/soil/config/nginx.conf;
 ```
 
 ```
@@ -34,7 +31,15 @@ sudo -su soil
 cd /home/soil
 source ~/.profile
 soil@staging:~/src/soil$ vim config/nginx.conf
-Add 
+Add
+/etc/letsencrypt/live/staging.terraprobe.mahal.co.nz/cert.pem; ssl_certificate_key  /etc/letsencrypt/live/staging.terraprobe.mahal.co.nz/privkey.pem; server_name  
+```
+
+As ubuntu
+```
+sudo vim /etc/nginx/nginx.conf
+add include /home/soil/src/soil/config/nginx.conf;
+certbot install --cert-name staging.terraprobe.mahal.co.nz
 ```
 
 ## home/soil/src/soil/config/uwsgi.ini
