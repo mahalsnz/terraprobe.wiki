@@ -1,6 +1,7 @@
 ## home/soil/src/soil/config/uwsgi.ini
 
-```[uwsgi]
+```
+[uwsgi]
 # variables
 projectname = soil
 base = /home/soil/src/soil
